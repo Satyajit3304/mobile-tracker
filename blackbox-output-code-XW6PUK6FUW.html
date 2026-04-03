@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Number Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📱 Mobile Number Tracker</h1>
+            <p>Track calls, SMS, and location history</p>
+        </header>
+
+        <!-- Track Number Form -->
+        <div class="track-form">
+            <input type="tel" id="phoneNumber" placeholder="+1 (555) 123-4567" required>
+            <button onclick="trackNumber()">Track Number</button>
+        </div>
+
+        <!-- Stats Dashboard -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Numbers</h3>
+                <div class="stat-number" id="totalNumbers">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Active Tracking</h3>
+                <div class="stat-number" id="activeTracking">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Calls</h3>
+                <div class="stat-number" id="totalCalls">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total SMS</h3>
+                <div class="stat-number" id="totalSMS">0</div>
+            </div>
+        </div>
+
+        <!-- Number List -->
+        <div class="numbers-list">
+            <h3>Tracked Numbers</h3>
+            <div id="numbersContainer"></div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="activity-section">
+            <h3>Recent Activity</h3>
+            <ul id="activityList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
